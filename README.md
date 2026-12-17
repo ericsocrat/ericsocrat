@@ -30,10 +30,10 @@ I write the requirements and acceptance criteria and break the work into tasks. 
 
 | Project | What it is |
 |---|---|
-| [**Decision OS**](https://github.com/ericsocrat/decision-os) · [live](https://decision-os-app.vercel.app) | A tool for structured decisions: weighted criteria, scores and sensitivity analysis. Runs in the browser, with no accounts and no backend. Next.js and TypeScript. |
-| [**SocratBench Code**](https://github.com/ericsocrat/socratbench-code) | A local benchmark of seven open coding models on three real repository tasks, run in isolated Docker containers, with the methods, results and limitations written up. |
 | [**ericsocrat.com**](https://ericsocrat.com) | My portfolio. Next.js on Cloudflare, with automated unit and end-to-end tests and CI checks. |
 | [**upperslate.com**](https://upperslate.com) | Upperslate's website. Astro and TypeScript on Cloudflare, with automated accessibility and quality checks. |
+| [**Decision OS**](https://github.com/ericsocrat/decision-os) · [live](https://decision-os-app.vercel.app) | A tool for structured decisions: weighted criteria, scores and sensitivity analysis. Runs in the browser, with no accounts and no backend. Next.js and TypeScript. |
+| [**SocratBench Code**](https://github.com/ericsocrat/socratbench-code) | A local benchmark of seven open coding models on three real repository tasks, run in isolated Docker containers, with the methods, results and limitations written up. |
 
 <img src="assets/wave.svg" width="100%" />
 
