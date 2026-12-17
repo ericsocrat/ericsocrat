@@ -22,7 +22,7 @@ I build software for businesses: reporting tools, dashboards and websites. I com
 
 ## 🧠 How I build
 
-I write the requirements and acceptance criteria and break the work into tasks. AI coding agents (Claude Code and Codex) write most of the code, I review the result, and automated tests and CI checks run before anything ships.
+I write the requirements and acceptance criteria and break the work into tasks. AI coding agents write most of the code, I review the result, and automated tests and CI checks run before anything ships.
 
 <img src="assets/wave.svg" width="100%" />
 
@@ -30,8 +30,8 @@ I write the requirements and acceptance criteria and break the work into tasks. 
 
 | Project | What it is |
 |---|---|
-| [**ericsocrat.com**](https://ericsocrat.com) | My portfolio. Next.js on Cloudflare, with automated unit and end-to-end tests and CI checks. |
-| [**upperslate.com**](https://upperslate.com) | Upperslate's website. Astro and TypeScript on Cloudflare, with automated accessibility and quality checks. |
+| [**ericsocrat.com**](https://ericsocrat.com) | My portfolio. Next.js, with automated unit and end-to-end tests and CI checks. |
+| [**upperslate.com**](https://upperslate.com) | Upperslate's website. Astro and TypeScript, with automated accessibility and quality checks. |
 | [**Decision OS**](https://github.com/ericsocrat/decision-os) · [live](https://decision-os-app.vercel.app) | A tool for structured decisions: weighted criteria, scores and sensitivity analysis. Runs in the browser, with no accounts and no backend. Next.js and TypeScript. |
 | [**SocratBench Code**](https://github.com/ericsocrat/socratbench-code) | A local benchmark of seven open coding models on three real repository tasks, run in isolated Docker containers, with the methods, results and limitations written up. |
 
@@ -41,8 +41,6 @@ I write the requirements and acceptance criteria and break the work into tasks. 
 
 <div align="center">
 
-![Claude Code](https://img.shields.io/badge/Claude_Code-191919?style=for-the-badge&logo=claude&logoColor=D97757)
-![Codex](https://img.shields.io/badge/Codex-191919?style=for-the-badge)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
